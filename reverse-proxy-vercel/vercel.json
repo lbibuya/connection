@@ -1,0 +1,13 @@
+{
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/api/proxy/$1"
+    }
+  ],
+  "functions": {
+    "api/proxy/**/*.js": {
+      "maxDuration": 60
+    }
+  }
+}
